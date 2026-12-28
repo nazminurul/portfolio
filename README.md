@@ -6,7 +6,7 @@ This website brings together various projects and learning experiences in statis
 
 ## Explore & Connect
 
-**Live Portfolio:** [Visit Website](YOUR_WEBSITE_URL)
+**Live Portfolio:** [Visit Website](https://nazminurul.github.io/portfolio/)
 
 **Get in Touch**
 
