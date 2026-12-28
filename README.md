@@ -10,7 +10,7 @@ This website brings together various projects and learning experiences in statis
 
 **Get in Touch**
 
-[Email](nazmiinurull@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nazminurul) · [GitHub](https://github.com/nazminurul)
+[Email](mailto:nazmiinurull@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nazminurul) · [GitHub](https://github.com/nazminurul)
 
 ---
 
