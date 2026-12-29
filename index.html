@@ -276,7 +276,7 @@
       <div class="body">
         <h3>Perbandingan Metode Peramalan Deret Waktu dalam Peramalan Konsentrasi CO2 Atmosfer Global</h3>
         <p>
-            A time series forecasting project analyzing global atmospheric carbon dioxide (CO₂) concentrations using historical monthly data from 2020 to 2024. The study compares multiple forecasting methods to identify the most suitable model for capturing the underlying trend and seasonal patterns.A time series forecasting project analyzing monthly rice production in West Java throughout 2025. The study applies Grey (1,1) and Grey-Markov models to forecast rice production for January 2026 and examine their forecasting performance.
+            A time series forecasting project analyzing global atmospheric carbon dioxide (CO₂) concentrations using historical monthly data from 2020 to 2024. The study compares multiple forecasting methods to identify the most suitable model for capturing the underlying trend and seasonal patterns.
         </p>
 
         <p class="tools-used">
@@ -288,7 +288,8 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted descriptive statistical analysis, time series visualization, and Periodogram testing to examine the data's trend, seasonality, and long-memory characteristics. Applied and compared ten forecasting methods: Naive, Simple Average, Single and Double Moving Average, Single Exponential Smoothing (SES), Adaptive Response Rate Single Exponential Smoothing (ARRSES), Brown, Holt, Holt-Winters, and Decomposition. Evaluated model performance using Mean Absolute Percentage Error (MAPE), Mean Absolute Deviation (MAD), and Mean Squared Error (MSE) to determine the best-performing forecasting method. </p>
           <p><b>Outcome:</b> Identified an increasing trend and annual seasonal pattern in global atmospheric CO₂ concentrations. Among the ten forecasting methods, Holt-Winters achieved the best performance, with the lowest MAPE (0.0017), MAD (0.6969), and MSE (0.7967). The results indicate that Holt-Winters is the most suitable method among those evaluated, as it captures both trend and seasonal components in the data.</p>
-        <p class="res" data-links="comp"></p>
+       </details>
+       <p class="res" data-links="comp"></p>
       </div>
     </article>
 
@@ -308,6 +309,8 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted descriptive statistical analysis and correlation assessment to examine variable characteristics and relationships. Standardized the data using Z-score transformation and calculated Euclidean distances to measure similarities between provinces. Applied Agglomerative Hierarchical Clustering using five linkage methods: Single, Average, Ward, Complete, and Centroid. Compared clustering performance using the Silhouette Score to select the most suitable linkage method and determine the optimal number of clusters. Interpreted the resulting clusters based on provincial healthcare indicator profiles. </p>
           <p><b>Outcome:</b> Identified three distinct clusters of Indonesian provinces using Ward linkage, achieving a Silhouette Score of 0.6355. The resulting groups represented provinces with relatively moderate healthcare system characteristics, provinces in Java with comparatively stronger healthcare resources and infrastructure, and Papua Pegunungan with substantial limitations in healthcare workforce, facilities, sanitation, and drinking water access. The findings highlighted regional disparities in healthcare system resilience and provided insights to support more targeted, region-specific health policy planning. </p>
+        </details>
+       
         <p class="res" data-links="adm2"></p>
       </div>
     </article>
@@ -328,6 +331,7 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted exploratory data analysis to examine the distribution of purchase outcomes, numerical predictors, and visitor characteristics. Assessed multicollinearity using Variance Inflation Factor (VIF), then developed a binary logistic regression model using Page Values, Exit Rates, Product Related Duration, and Visitor Type. Evaluated predictor significance through likelihood ratio and Wald tests, interpreted significant predictors using odds ratios, and assessed model fit using the Hosmer–Lemeshow test. Model performance was evaluated using pseudo R-squared, ROC-AUC, and classification metrics based on an optimized probability threshold.</p>
           <p><b>Outcome:</b>Identified Page Values, Exit Rates, and Product Related Duration as statistically significant predictors of purchase outcomes, while Visitor Type was not significant. The logistic regression model achieved an AUC of 0.9563 and a Nagelkerke R-squared of 0.5524. Using an optimized threshold of 0.0775, the model obtained 92.0% accuracy, 88.16% sensitivity, 92.32% specificity, and 90.24% balanced accuracy. The findings highlight the importance of website engagement metrics in understanding online purchasing behavior.</p>
+        </details>
         <p class="res" data-links="adk"></p>
       </div>
     </article>
@@ -349,6 +353,7 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted descriptive statistical analysis to examine the characteristics of SRQ-20 and GQ-6 scores. Evaluated instrument validity using Corrected Item–Total Correlation and reliability using Cronbach's Alpha. Developed a binary logistic regression model with mental distress status as the dependent variable and the mean GQ-6 score as the predictor. Assessed model assumptions using the Box–Tidwell test, examined predictor significance through Likelihood Ratio and Wald tests, and interpreted the estimated relationship using odds ratios and confidence intervals. Model adequacy was further assessed using the Hosmer–Lemeshow test and McFadden pseudo-R-squared.</p>
           <p><b>Outcome:</b>Found no statistically significant association between gratitude scores and mental distress status (β = −0.3169, p = 0.456). Although the estimated odds ratio of 0.728 suggested a negative association, the result did not provide sufficient statistical evidence that higher gratitude was associated with lower odds of mental distress. The model also yielded a McFadden pseudo-R-squared of 0.003, indicating limited explanatory contribution from gratitude alone. The findings highlight the complexity of mental distress and the potential relevance of examining additional psychological and social factors.</p>
+        </details>
         <p class="res" data-links="sosio"></p>
       </div>
     </article>
@@ -369,6 +374,8 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted exploratory data analysis to examine trends and variations in macroeconomic indicators across countries and over time. Developed a Fixed Effects Model (FEM) to account for unobserved country-specific characteristics. Performed diagnostic assessments, including outlier and influential observation detection using studentized residuals and DFFITS, multicollinearity testing using VIF, linearity testing using Ramsey RESET, heteroskedasticity testing using the Breusch–Pagan test, and autocorrelation testing using the Breusch–Godfrey/Wooldridge test. Applied robust standard errors to address autocorrelation and conducted simultaneous and partial significance tests to evaluate the predictors.</p>
           <p><b>Outcome:</b> Identified inflation as the only statistically significant predictor of GDP growth in the partial significance tests, with a negative estimated coefficient of −0.1304 and a p-value of 0.008553. Government expenditure, population, and current account balance did not show statistically significant individual associations at the 5% significance level. The model was statistically significant overall, with a Wald test p-value of 0.000066. The analysis also identified four influential observations and detected autocorrelation, which was addressed using robust standard errors.</p>
+        </details>
+       
         <p class="res" data-links="ekmet"></p>
       </div>
     </article>
@@ -389,6 +396,7 @@
           <summary>Project details</summary>
           <p><b>Approach:</b> Conducted preliminary data analysis and assumption testing, including correlation analysis, multivariate normality testing using Mardia’s test, covariance homogeneity testing using Box’s M test, independence assessment, multicollinearity testing using Variance Inflation Factor (VIF), and linearity assessment using the Ramsey RESET test. Applied One-Way MANOVA to examine multivariate differences in Agriculture, Examination, and Catholic variables between high and low infant mortality groups. Subsequently, developed a Linear Discriminant Analysis (LDA) model to classify observations into the two infant mortality categories and evaluated its performance using a confusion matrix, accuracy, sensitivity, specificity, and Cohen’s Kappa.</p>
           <p><b>Outcome:</b> The One-Way MANOVA results indicated no statistically significant multivariate differences between the high and low infant mortality groups (p-value = 0.2543). The LDA model achieved a classification accuracy of 59.57%, with a Cohen’s Kappa of 0.1889 and a balanced accuracy of 59.63%, indicating limited classification performance. Examination had the largest discriminant coefficient among the three predictors, although the resulting model did not clearly separate the two groups. These findings suggest that the selected socioeconomic indicators provide limited discriminatory information for classifying infant mortality levels.</p>
+        </details>
         <p class="res" data-links="adm1"></p>
       </div>
     </article>
@@ -444,6 +452,16 @@
             <span class="by">Dicoding Indonesia · 2026</span>
           </summary>
           <p>Spec-Driven Development | Prompt Engineering</p>
+          <!-- <p class="res"><a href="URL" target="_blank" rel="noopener">View credential</a></p> -->
+        </details>
+
+       <details class="cert">
+          <summary>
+            <span class="seal">✓</span>
+            <span class="title">Belajar Dasar Cloud dan Gen AI di AWS</span>
+            <span class="by">Dicoding Indonesia · 2026</span>
+          </summary>
+          <p>Cloud Computing | Generative AI</p>
           <!-- <p class="res"><a href="URL" target="_blank" rel="noopener">View credential</a></p> -->
         </details>
        
