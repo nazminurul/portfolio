@@ -11,7 +11,7 @@ const CONTACT = {
     "Website Syntax": 'https://drive.google.com/drive/folders/1hnSH2tUl9K9MIqCLKYGGgFeL2V_wgUw0?usp=drive_link'},
 
   province: { 
-    Dashboard: 'https://github.com/bijanaditri-dotcom/indonesia-sdg-clustering', 
+    Dashboard: 'https://indonesia-sdg-clustering.vercel.app/', 
     Slides: 'https://drive.google.com/file/d/1s8GawiBy3M1dz6LyCoiYBz2fns4Me-2d/view?usp=drive_link', 
     Rpubs: 'https://rpubs.com/nazminurul/projek-damin'},
 
