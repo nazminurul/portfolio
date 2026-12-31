@@ -1,5 +1,5 @@
 const CONTACT = { 
-  email: 'nazmiinurull@gmail.com', 
+  email: 'nazminurul.work@gmail.com', 
   instagram: 'https://www.instagram.com/nazzm.ii', 
   linkedin: 'https://www.linkedin.com/in/nazminurul', 
   github: 'https://github.com/nazminurul' };
